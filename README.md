@@ -23,15 +23,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=liteshghute&theme=tokyonight&hide_border=true" alt="streak stats"/>
-</div>
-
----
-
 
 ## 🛠️ Tech Stack
 
